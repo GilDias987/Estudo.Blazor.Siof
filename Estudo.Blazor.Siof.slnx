@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Service/">
+    <Project Path="Estudo.Blazor.Siof.WebUI/Estudo.Blazor.Siof.WebUI.csproj" />
+  </Folder>
+</Solution>
